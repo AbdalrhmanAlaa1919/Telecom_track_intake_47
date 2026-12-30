@@ -53,7 +53,8 @@ working Area                                Staging Area                     Loc
 
 Your PC                                                                          changes (commit)          ===================================================> git remote add origin urlRepo
 
-create new Files (untracked files)                                                                                                                                   git push origin master (remote branch )
+create new Files (untracked files)                                                                               <========================      git pull origin master                                                                                                                             git push origin master (remote branch )
+
 changes (updates)
  
                                  ==========>git add fileName 

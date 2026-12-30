@@ -1,0 +1,32 @@
+======= Day1 : Version Control =====
+
+-- Histroy of Git 
+- Install Git 
+-- Git Commands 
+
+
+
+============== 
+git init : inialize git 
+
+git status : check status
+
+
+snapShot : Commit save changes 
+
+=============== Staus of Git ===================
+
+working Area                                Staging Area                     Local Area   (.git)                 Remote
+
+Your PC                                                                          changes (commit)
+
+create new Files (untracked files)
+changes (updates)
+ 
+                                 ==========>git add fileName 
+                                 ==========>git add file1  file2
+                                 ==========>git add --all         =========> git commit -m "msg"
+                                 ==========>git add -a                          == -m : message 
+                                 ==========>git add .                --> message naming convension :
+                                                                             type(scope):shot description
+                                                                               git commit -m "auth(login-page):handel function login and register"

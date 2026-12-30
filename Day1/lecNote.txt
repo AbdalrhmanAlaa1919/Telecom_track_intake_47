@@ -53,4 +53,4 @@ changes (updates)
                                                                                git commit -m "auth(login-page):handel function login and register"
 
 
-    ======================================= file must be added at least one  ==========> git commit -a -m "msg"
+    =========== file must be added at least one  (file must be not untracked) ==> git commit -a -m "msg"

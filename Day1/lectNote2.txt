@@ -17,3 +17,34 @@ database:database name
 userName:
 password:
 key:
+
+
+
+===================== Steps ==============
+
+pc : create foler of project 
+
+git init
+
+README.md File
+.gitignore 
+
+------- git add .
+------ git commit -m "docs:(files):add strucrue of project"
+---- git remote add origin Repo_URL
+---- git push origin master
+
+
+-------------- changes  after first time--------
+git status (add , commit)
+git add .
+git commit -m "msg"
+
+git push origin master  : 
+                       No changes On REmote (head , origin (on same commit)) => Done
+                       changes On REmote (head , origin ( not on same commit)) => Error ==> pull changes
+
+                       pull Changes : git pull origin master
+
+                       changes on Different Files : Auto merge
+                       changes on same Files : conflict ===> solve conflict

@@ -54,3 +54,20 @@ changes (updates)
 
 
     =========== file must be added at least one  (file must be not untracked) ==> git commit -a -m "msg"
+    =========== file must be added at least one  (file must be not untracked) ==> git commit -am "msg"
+
+                       <===================== git reset : reset all file (move all staged filles) (save any change)
+                       <===================== git reset index.html : reset index.html file (save code )
+                       <========== git add before =========== git resetore --staged index.html : reset index.html file +( save code )
+
+
+file (new , update) : git restore fileName : remove change 
+
+                                                        <=====================
+                                                        1- save code  : git reset --soft Head~1 : reset last commit
+                                                        1- save code  : git reset --soft Head~2 : reset last two commit
+                                                        1- save code  : git reset --soft Head~N : n : refer number of commits that U want to  Back 
+                                                        2- remove code  : git reset --hard Head~1 : reset last commit
+                                                        2- remove code  : git reset --hard Head~2 : reset last two commit
+                                                        2- remove code  : git reset --hard Head~N : n : refer number of commits that U want to  Back  + remove code 
+                                                       

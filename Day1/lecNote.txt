@@ -51,3 +51,6 @@ changes (updates)
                                  ==========>git add .                --> message naming convension :
                                                                              type(scope):shot description
                                                                                git commit -m "auth(login-page):handel function login and register"
+
+
+    ======================================= file must be added at least one  ==========> git commit -a -m "msg"

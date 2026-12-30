@@ -61,3 +61,5 @@ settings : Collaborators + add new collaborator
 ============ GitHub Pages : Deploy project By GitHub
 
 contain page : index.html ===> same  path of folder .git
+
+https://ayaatadel.github.io/Telecom_track_intake_47/Day1/index.html

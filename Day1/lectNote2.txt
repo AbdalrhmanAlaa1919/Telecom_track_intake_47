@@ -55,3 +55,9 @@ git push origin master  :
 ================= Collaborators ========
 
 settings : Collaborators + add new collaborator
+
+
+
+============ GitHub Pages : Deploy project By GitHub
+
+contain page : index.html ===> same  path of folder .git

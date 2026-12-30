@@ -11,8 +11,29 @@ git init : inialize git
 
 git status : check status
 
+git log : show commits 
 
+commit : hashId , Author , Date , message 
+
+--------------------------------------------------
+$ git log
+commit b84a8e3a74209ea636915ce32a49a08dfe227564 (HEAD -> master)
+Author: ayaatadel <ayaatadel128@gmail.com>
+Date:   Wed Dec 30 10:11:46 2026 +0200
+
+    docs(lecNote):add commits commands
+    ---------------------------------------------------
+
+git log --oneline : show preif of commits
+
+$ git log --oneline
+b84a8e3 (HEAD -> master) docs(lecNote):add commits commands
+c170879 docs(lecNote):add commands of git
+
+**************************************
 snapShot : Commit save changes 
+Head : Pointer (local) -> refer last change (commit)
+
 
 =============== Staus of Git ===================
 

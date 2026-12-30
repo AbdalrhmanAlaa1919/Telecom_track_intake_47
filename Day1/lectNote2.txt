@@ -1,0 +1,19 @@
+README File : file written by Mark down language
+
+-- documentaion 
+-- instruction 
+
+
+
+Mark Up :language (HTML) : tag ===> text format 
+Mark down  :language  : text  ===> format tag 
+
+
+
+============== 
+.gitignore: file (Add path all files that i want not to upload og git hub) 
+
+database:database name 
+userName:
+password:
+key:

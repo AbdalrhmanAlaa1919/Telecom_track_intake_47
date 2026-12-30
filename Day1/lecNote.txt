@@ -34,14 +34,26 @@ c170879 docs(lecNote):add commands of git
 snapShot : Commit save changes 
 Head : Pointer (local) -> refer last change (commit)
 
+*********************************************
+================ Handel Core Editor :https://git-scm.com/book/en/v2/Appendix-C:-Git-Commands-Setup-and-Config
+-- Vs Code :git config --global core.editor "code --wait"
+
+================ Link Between Git & GitHub 
+- git config --global user.name"userName"
+- git config --global user.email"userEmail"
+
+******************* GIT Hub 
+
+-- repository (Repo) : place that you save code 
+
 
 =============== Staus of Git ===================
 
-working Area                                Staging Area                     Local Area   (.git)                 Remote
+working Area                                Staging Area                     Local Area   (.git)                                                              Remote  :: GitHub
 
-Your PC                                                                          changes (commit)
+Your PC                                                                          changes (commit)          ===================================================> git remote add origin urlRepo
 
-create new Files (untracked files)
+create new Files (untracked files)                                                                                                                                   git push origin master (remote branch )
 changes (updates)
  
                                  ==========>git add fileName 
